@@ -1,0 +1,26 @@
+==================================
+SYSTEM INFORMATION REPORT
+Name: Dushyant Singh
+Roll Number: 2601730172
+Date: Sat Dec  5 23:13:13 IST 2026
+==================================
+
+Operating System:
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+
+CPU Information:
+Apple M5
+CPU Cores: 10
+
+Memory Information:
+Total RAM: 17179869184 bytes
+
+Top 3 Processes by CPU:
+10476  79.6 /Applications/BlueStacks.app/Contents/MacOS/BlueStacks
+  540   9.7 /usr/sbin/coreaudiod
+  413   5.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+  661   3.3 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+
+Report generated successfully.
